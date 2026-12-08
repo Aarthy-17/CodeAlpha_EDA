@@ -1,0 +1,139 @@
+
+NETFLIX DATASET - EDA SUMMARY REPORT
+====================================
+
+1. DATASET OVERVIEW
+
+Total titles: 8807
+Total columns: 14
+
+2. CONTENT TYPE ANALYSIS
+
+Movies: 6131
+TV Shows: 2676
+
+Movie percentage: 69.62%
+TV Show percentage: 30.38%
+
+3. COUNTRY ANALYSIS
+
+Top content-producing country: United States
+
+Top 10 countries:
+country
+United States     3690
+India             1046
+United Kingdom     806
+Canada             445
+France             393
+Japan              318
+Spain              232
+South Korea        231
+Germany            226
+Mexico             169
+
+4. RELEASE YEAR ANALYSIS
+
+Most common release year: 2018
+
+Top 10 release years:
+release_year
+2018    1147
+2017    1032
+2019    1030
+2020     953
+2016     902
+2021     592
+2015     560
+2014     352
+2013     288
+2012     237
+
+5. CONTENT ADDITION TREND
+
+Titles added by year:
+year_added
+2008       2
+2009       2
+2010       1
+2011      13
+2012       3
+2013      11
+2014      24
+2015      82
+2016     429
+2017    1188
+2018    1649
+2019    2016
+2020    1879
+2021    1498
+
+6. GENRE ANALYSIS
+
+Most common genre: International Movies
+
+Top 10 genres:
+listed_in
+International Movies        2752
+Dramas                      2427
+Comedies                    1674
+International TV Shows      1351
+Documentaries                869
+Action & Adventure           859
+TV Dramas                    763
+Independent Movies           756
+Children & Family Movies     641
+Romantic Movies              616
+
+7. MOVIE DURATION ANALYSIS
+
+Average movie duration: 99.58 minutes
+
+Median movie duration: 98.00 minutes
+
+Minimum movie duration: 3 minutes
+
+Maximum movie duration: 312 minutes
+
+8. CONTENT RATINGS
+
+Top content ratings:
+rating
+TV-MA    3207
+TV-14    2160
+TV-PG     863
+R         799
+PG-13     490
+TV-Y7     334
+TV-Y      307
+PG        287
+TV-G      220
+NR         80
+
+9. HYPOTHESIS TESTING
+
+P-value: 6.860469409908226e-305
+
+Decision: Reject the null hypothesis.
+
+Conclusion: There is statistical evidence that Movies make up more than 50% of titles.
+
+10. OUTLIER DETECTION
+
+Number of movie duration outliers: 450
+
+11. DATA QUALITY
+
+Total missing cells: 4320
+Duplicate rows remaining: 0
+Missing release years: 0
+Missing movie durations: 3
+Missing date_added values: 10
+
+Note:
+Statistical outliers are not necessarily incorrect data.
+They should be investigated before being removed.
+
+====================================
+END OF REPORT
+====================================
